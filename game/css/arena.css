@@ -1,0 +1,28 @@
+/* Volta Arena — page chrome only. The game itself is drawn on the canvas;
+   this file just centres it on a dark stadium-night page. */
+html, body {
+  margin: 0;
+  padding: 0;
+  background: #0a1020;
+  min-height: 100%;
+  font-family: system-ui, sans-serif;
+}
+#stage {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  min-height: 100vh;
+  padding: 12px;
+  box-sizing: border-box;
+}
+#game {
+  display: block;
+  width: min(1280px, 100%);
+  height: auto;
+  border-radius: 12px;
+  box-shadow: 0 12px 48px rgba(0, 0, 0, 0.6);
+  cursor: crosshair;
+  background: #359138;
+}
+#fallback { display: none; color: #cbd5e1; text-align: center; }
